@@ -1,0 +1,33 @@
+name: BandNav
+options:
+  bundleIdPrefix: com.bandnav
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+
+targets:
+  BandNav:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: BandNav/Sources
+    info:
+      path: BandNav/Info.plist
+      properties:
+        CFBundleDisplayName: BandNav
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        UIBackgroundModes:
+          - location
+        NSLocationWhenInUseUsageDescription: "BandNav membutuhkan lokasi untuk menampilkan posisi di peta dan panduan rute."
+        NSLocationAlwaysAndWhenInUseUsageDescription: "BandNav membutuhkan akses lokasi selalu agar notifikasi belokan tetap dikirim ke Huawei Band 11 saat layar iPhone terkunci."
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.bandnav.app
+        MARKETING_VERSION: "1.0.0"
+        CURRENT_PROJECT_VERSION: "1"
+        SWIFT_VERSION: "5.9"
+        CODE_SIGN_STYLE: Manual
+        CODE_SIGNING_ALLOWED: NO

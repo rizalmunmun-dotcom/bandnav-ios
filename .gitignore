@@ -1,0 +1,4 @@
+.DS_Store
+BandNav.xcodeproj/
+build/
+BandNav/Info.plist
